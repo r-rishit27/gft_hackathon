@@ -1,1 +1,1 @@
-https://les-rim-situated-polls.trycloudflare.com
+https://api.trycloudflare.com

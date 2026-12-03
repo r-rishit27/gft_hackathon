@@ -1,1 +1,1 @@
-https://characterization-reads-collectors-election.trycloudflare.com
+https://api.trycloudflare.com

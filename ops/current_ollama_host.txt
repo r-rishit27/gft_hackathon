@@ -1,1 +1,1 @@
-https://half-affairs-protocols-place.trycloudflare.com
+https://api.trycloudflare.com

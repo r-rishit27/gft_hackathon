@@ -1,1 +1,1 @@
-https://processed-accessed-beverage-two.trycloudflare.com
+https://api.trycloudflare.com

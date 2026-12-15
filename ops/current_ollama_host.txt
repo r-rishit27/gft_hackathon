@@ -1,1 +1,1 @@
-https://finite-further-cotton-visitors.trycloudflare.com
+https://api.trycloudflare.com

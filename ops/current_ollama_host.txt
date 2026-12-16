@@ -1,1 +1,1 @@
-https://familiar-galaxy-directive-guild.trycloudflare.com
+https://api.trycloudflare.com

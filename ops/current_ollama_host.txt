@@ -1,1 +1,1 @@
-https://adapter-making-amd-workforce.trycloudflare.com
+https://api.trycloudflare.com

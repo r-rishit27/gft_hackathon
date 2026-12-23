@@ -1,1 +1,1 @@
-https://row-shirt-flush-aquatic.trycloudflare.com
+https://api.trycloudflare.com
